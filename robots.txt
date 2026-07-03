@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Khi có tên miền thật, thêm dòng Sitemap với URL tuyệt đối của sitemap.xml.
